@@ -1,0 +1,36 @@
+# Visual Studio / .NET
+bin/
+obj/
+.vs/
+**/.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# QuickFIX runtime
+store/
+log/
+
+# Node / React / Vite
+node_modules/
+dist/
+build/
+.vite/
+
+# Logs
+*.log
+logs/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Ambiente local
+appsettings.Development.json
+.env
+.env.local
+
+# Temporários
+*.tmp
+*.cache
